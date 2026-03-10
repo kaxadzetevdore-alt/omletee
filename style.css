@@ -1,0 +1,85 @@
+body{
+    background-color: hsl(330, 100%, 98%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200vh;
+    margin: 0;
+}
+.container{
+    width: 600px;
+    height: fit-content;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+}
+img{
+    width: 600px;
+    border-radius: 15px;
+}
+.recipe{
+    padding: 3px 20px;
+    width: 560px;
+    height: fit-content;
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 15px;
+}
+.recipe h3{
+    color: hsl(332, 51%, 32%);
+}
+.ingredients h2{
+    color: hsl(332, 51%, 32%);
+}
+.instructions li{
+    margin: 2px;
+}
+.instructions h2{
+    color: hsl(332, 51%, 32%);
+}
+.nutrition h2{
+    color: hsl(332, 51%, 32%);
+}
+.nutrition span{
+    color: hsl(332, 51%, 32%);
+}
+.calories{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 300px;
+    padding: 2px 20px;
+}
+.carbs{
+    display: flex;
+    align-items: center;
+    padding: 2px 20px;
+    justify-content: space-between;
+    width: 300px;
+}
+.protein{
+    display: flex;
+    align-items: center;
+    padding: 2px 20px;
+    justify-content: space-between;
+    width: 300px;
+}
+.fat{
+    display: flex;
+    align-items: center;
+    padding: 2px 20px;
+    justify-content: space-between;
+    width: 300px;
+}
+p{
+    color: hsl(30, 10%, 34%);
+}
+li{
+    color: hsl(30, 10%, 34%);
+}
+b{
+    color: black;
+}
